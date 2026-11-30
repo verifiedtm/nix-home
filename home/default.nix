@@ -29,6 +29,7 @@
     ./starship.nix
     ./stylix.nix
     ./television.nix
+    ./trash.nix
     ./tuicr.nix
     ./vim.nix
     ./whiptail.nix
