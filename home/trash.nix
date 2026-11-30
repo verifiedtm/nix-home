@@ -5,5 +5,6 @@
 
   programs.zsh.shellAliases = {
     rm = "trash-put";
+    rm! = "command rm";
   };
 }
