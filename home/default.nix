@@ -26,6 +26,7 @@
     ./nushell.nix
     ./readline.nix
     ./ripgrep.nix
+    ./rust.nix
     ./starship.nix
     ./stylix.nix
     ./television.nix
