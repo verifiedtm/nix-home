@@ -1,7 +1,7 @@
-{ pkgs, ... }:
+{ config, lib, pkgs, ... }:
 
 {
-  home.packages = [ pkgs.rust-analyzer ];
+  home.packages = lib.mkIf config.programs.cargo.enable [ pkgs.rust-analyzer ];
 
   programs.cargo = {
     enable = true;
