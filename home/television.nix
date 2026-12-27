@@ -3,7 +3,7 @@
 {
   programs.television = {
     enable = true;
-    package = null;
+    # package = null;
     enableZshIntegration = true;
     enableBashIntegration = true;
   };
