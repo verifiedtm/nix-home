@@ -43,6 +43,17 @@
     enable = true;
   };
 
+  services.home-manager = {
+    autoExpire = {
+      enable = true;
+      frequency = "weekly";
+      store = {
+        cleanup = true;
+        options = "--delete-older-than 14d";
+      };
+    };
+  };
+
   home = {
     sessionVariables = {
       DOTNET_CLI_TELEMETRY_OPTOUT = "1";
