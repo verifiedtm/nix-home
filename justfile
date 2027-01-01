@@ -13,11 +13,3 @@ just-fmt:
 
 [group('format')]
 format: nixfmt just-fmt
-
-[group('nix')]
-update *inputs:
-    nix flake update {{ inputs }}
-
-[group('nix')]
-check:
-    nix flake check --all-systems
